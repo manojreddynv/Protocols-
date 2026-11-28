@@ -114,7 +114,8 @@ The simulation waveform confirms that:
 ---
 
 ## Simulation Waveform
-![Simulation Waveform](waveform.png)
+![Simulation Waveform](spi_waveform.png)
+![Simulation Waveform](spi_waveform1.png)
 
 ---
 
