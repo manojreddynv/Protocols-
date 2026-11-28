@@ -48,8 +48,8 @@ The simulation waveform confirms that:
 
 - CS goes LOW before communication starts.
 - SCLK toggles only during data transfer.
-- MOSI changes on the Raising edge.  (for slave) receive - sample input on the rising edge.
-- MISO changes on the falling edge.  (for slave) transmit - change output on the falling edge.
+- MOSI changes on the falling edge (Master transmits on falling edge; Slave samples input on rising edge).
+- MISO changes on the falling edge (Slave transmits on falling edge; Master samples input on rising edge).
 - Both Master and Slave sample data on the rising edge.
 - Busy signal remains HIGH during transfer.
 - Done signal is asserted after completion.
