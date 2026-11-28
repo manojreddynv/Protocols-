@@ -5,6 +5,24 @@ This project implements an **SPI (Serial Peripheral Interface) Master** using **
 
 ---
 
+## Architecture Block Diagram
+```text
+                       +---------------------------------------+
+                       |           SPI Master (Mode 0)         |
+  clk (100MHz) ------->|                                       |
+  rst_n -------------->|  +---------------+   +-------------+  |------> sclk (1MHz)
+  start -------------->|  | Clock Divider |-->|    Edge     |  |
+  tx_data[7:0] ------->|  |  (CLK_DIV=50) |   |  Detector   |  |------> cs_n
+                       |  +---------------+   +------+------+  |
+  rx_data[7:0] <-------|                             |         |------> mosi
+  busy <---------------|  +--------------------------v------+  |
+  done <---------------|  |   FSM Controller & Shift Regs   |  |<------ miso
+                       |  |   (IDLE -> SHIFT -> DONE_ST)    |  |
+                       |  +---------------------------------+  |
+                       +---------------------------------------+
+```
+---
+
 ## Features
 - **SPI Mode 0 (`CPOL = 0`, `CPHA = 0`):** Idle-low clock with rising-edge sampling and falling-edge shifting.
 - **Full-Duplex Communication:** Simultaneous transmission (`MOSI`) and reception (`MISO`).
