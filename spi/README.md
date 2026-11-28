@@ -78,8 +78,8 @@ The transmitted and received data matched successfully.
 ---
 
 ## Simulation Waveform
-![Simulation Waveform](waveform.png)
-![Simulation Waveform](waveform1.png)
+![Simulation Waveform](spi_waveform.png)
+![Simulation Waveform](spi_waveform1.png)
 
 ---
 
