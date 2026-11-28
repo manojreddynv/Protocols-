@@ -61,7 +61,7 @@ The transmitted and received data matched successfully.
 
 ## Simulation Waveform
 ![Simulation Waveform](waveform.png)
-![Simulation Waveform](waveform.png)
+![Simulation Waveform](waveform1.png)
 
 ---
 
