@@ -50,14 +50,19 @@ Verified using the self-checking testbench `tb_ahb_top` in **EDA Playground** (E
 4. **INCR4 Burst Write/Read:** `0x0000_0010` (`0x1111_0000` – `0x1111_0003`) (`[PASS]`)
 5. **WRAP4 Burst Write/Read:** `0x0000_0028` (`0x2222_0000` – `0x2222_0003`) (`[PASS]`)
 
-### Simulation Waveforms
+### Simulation Waveforms & Output
 
-* **Single Transfers, Wait States & Two-Cycle ERROR:**
-  `![Single Transfers and Error Waveform](waveforms/AHB1.png)`
-* **INCR4 & WRAP4 Burst Transfers:**
-  `![Burst Transfers Waveform](waveforms/AHB2.png)`
-  `![Burst Transfers Waveform](waveforms/AHB3.png)`
+#### 1. Single Transfers & Wait States (`HREADYOUT = 0`)
+![Single Transfers and Wait States](waveforms/AHB1.png)
 
+#### 2. Two-Cycle `ERROR` Response (`HRESP = 1`)
+![Two-Cycle Error Response](waveforms/AHB2.png)
+
+#### 3. `INCR4` & `WRAP4` Burst Transfers
+![Burst Transfers Waveform](waveforms/AHB3.png)
+
+#### 4. EDA Playground Simulation Output
+![EDA Playground Console Output](waveforms/AHB4.png)
 ---
 
 ## Repository Structure
